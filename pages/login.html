@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login Page</title>
+</head>
+
+<body>
+
+  <h1>Login System</h1>
+
+  <input type="text" id="email" placeholder="Enter email">
+
+  <br><br>
+
+  <input type="password" id="password" placeholder="Enter password">
+
+  <br><br>
+
+  <button id="loginBtn">Login</button>
+
+  <p id="message"></p>
+
+  <script>
+
+    document.getElementById('loginBtn').addEventListener('click', function () {
+
+      const email = document.getElementById('email').value;
+      const password = document.getElementById('password').value;
+      const message = document.getElementById('message');
+
+      if(email === '' && password === '') {
+        message.textContent = 'Email and password are required';
+      }
+
+      else if(email === '') {
+        message.textContent = 'Email is required';
+      }
+
+      else if(password === '') {
+        message.textContent = 'Password is required';
+      }
+
+      else if(email === 'admin@test.com' && password === '123456') {
+        message.textContent = 'Login successful';
+      }
+
+      else {
+        message.textContent = 'Invalid email or password';
+      }
+
+    });
+
+  </script>
+
+</body>
+</html>
