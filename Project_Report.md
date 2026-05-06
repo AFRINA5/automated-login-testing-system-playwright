@@ -127,3 +127,6 @@ GitHub repository link will be added here after uploading the project to GitHub.
 Name: Afrina Amir
 
 Project: Automated Login Testing System Using Playwright
+## GitHub Repository
+
+https://github.com/AFRINA5/automated-login-testing-system-playwright
