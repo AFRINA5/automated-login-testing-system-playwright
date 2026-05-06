@@ -130,3 +130,13 @@ Project: Automated Login Testing System Using Playwright
 ## GitHub Repository
 
 https://github.com/AFRINA5/automated-login-testing-system-playwright
+
+## Manual Test Cases
+
+| Test Case ID | Scenario | Input | Expected Result | Status |
+|--------------|----------|-------|----------------|--------|
+| TC-01 | Valid Login | admin@test.com / 123456 | Login successful | Passed |
+| TC-02 | Invalid Password | admin@test.com / wrong123 | Invalid credentials message | Passed |
+| TC-03 | Empty Email | Empty email / 123456 | Email is required message | Passed |
+| TC-04 | Empty Password | admin@test.com / Empty password | Password is required message | Passed |
+| TC-05 | Empty Fields | Empty email / Empty password | Required field validation message | Passed |
